@@ -18,11 +18,11 @@ export const heroContent: HeroContent = {
   subtitle: "Crafting scalable, user-focused applications with clean architecture and modern tech.",
   cta: { label: "View My Work", href: "/#projects" },
   resume: {
-    href: "/CV(English) - 2025 (software engineer).pdf",
+    href: "/Resume - 2026 (Software Engineer).pdf",
     downloadLabel: "Download Resume",
     previewLabel: "Preview Online",
     modalTitle: "Resume — Alexander Andersson",
-    downloadFileName: "Alexander-Andersson-CV-2025.pdf",
+    downloadFileName: "Alexander-Andersson-Resume-2026.pdf",
   },
 };
 
